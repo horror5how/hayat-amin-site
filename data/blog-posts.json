@@ -1354,5 +1354,13 @@
     "date": "2026-11-28",
     "category": "Founder Q&A",
     "hero": "/portraits-hayat/hayat-amin-portrait-dubai-2.jpg"
+  },
+  {
+    "slug": "field-service-ai-use-cases-2026-11-29",
+    "title": "Field Service AI Use Cases: The 7 a CEO Should Automate First",
+    "description": "The field service AI use cases worth doing first: answering and booking calls, filling schedule gaps, live arrival updates, answers for the technician on site, job notes, the handoff from job to invoice, and a live owner dashboard. Five come inside Jobber, Housecall Pro, ServiceTitan or Salesforce. Two need building. By Hayat Amin.",
+    "date": "2026-11-29",
+    "category": "Founder Q&A",
+    "hero": "/field-service-ai-use-cases-2026-11-29.jpg"
   }
 ]
