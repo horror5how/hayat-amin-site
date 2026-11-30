@@ -262,5 +262,11 @@
     "slug": "ai-finance-stack",
     "date": "2026-11-28",
     "pillar": "ai-for-cfos"
+  },
+  {
+    "question": "What should a CFO's 90 day AI roadmap look like?",
+    "slug": "cfo-ai-roadmap",
+    "date": "2026-11-30",
+    "pillar": "ai-for-cfos"
   }
 ]

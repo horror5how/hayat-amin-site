@@ -1370,5 +1370,13 @@
     "date": "2026-11-30",
     "category": "Founder Q&A",
     "hero": "/ai-implementation-roadmap-2026-11-30.jpg"
+  },
+  {
+    "slug": "cfo-ai-roadmap",
+    "title": "A 90 Day AI Roadmap for a CFO",
+    "description": "A CFO's 90 day AI roadmap has four phases: 2 weeks to measure the close, 2 weeks to set the rules, 4 weeks to put one agent live on the bank match, and 4 weeks to add a second agent and show the board one number that moved. Weeks, gates, owners and cost. By Hayat Amin.",
+    "date": "2026-11-30",
+    "category": "Founder Q&A",
+    "hero": "/portraits-hayat/hayat-amin-presentation1.jpg"
   }
 ]
