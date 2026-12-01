@@ -1378,5 +1378,13 @@
     "date": "2026-11-30",
     "category": "Founder Q&A",
     "hero": "/portraits-hayat/hayat-amin-presentation1.jpg"
+  },
+  {
+    "slug": "ai-agents-for-dental-practices-2026-12-01",
+    "title": "AI Agents for Dental Practices: The 7 Jobs a Dental Group Should Automate First",
+    "description": "The AI agents worth putting into a dental practice first: confirmations and rebooking, hygiene recall, missed calls, insurance verification, a second read on x-rays, joining the practice management system to the books, and a live dashboard across locations. Five you can buy. Two need building. By Hayat Amin.",
+    "date": "2026-12-01",
+    "category": "Founder Q&A",
+    "hero": "/ai-agents-for-dental-practices-2026-12-01.jpg"
   }
 ]
