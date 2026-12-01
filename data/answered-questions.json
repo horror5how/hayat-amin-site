@@ -268,5 +268,11 @@
     "slug": "cfo-ai-roadmap",
     "date": "2026-11-30",
     "pillar": "ai-for-cfos"
+  },
+  {
+    "question": "Which procurement work should I hand to AI agents first?",
+    "slug": "which-procurement-work-should-i-hand-to-ai-agents-first-2026-12-01",
+    "date": "2026-12-01",
+    "pillar": "ai-operations"
   }
 ]
