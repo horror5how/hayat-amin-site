@@ -280,5 +280,11 @@
     "slug": "ai-finance-transformation",
     "date": "2026-12-02",
     "pillar": "ai-for-cfos"
+  },
+  {
+    "question": "Do I need a fractional CFO, or can AI run my finance now?",
+    "slug": "do-i-need-a-fractional-cfo-or-can-ai-run-my-finance",
+    "date": "2026-12-02",
+    "pillar": "ai-finance"
   }
 ]
