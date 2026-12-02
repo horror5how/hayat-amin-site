@@ -1394,5 +1394,13 @@
     "date": "2026-12-01",
     "category": "Founder Q&A",
     "hero": "/portraits-hayat/hayat-amin-standing-professional.jpg"
+  },
+  {
+    "slug": "ai-proof-of-concept-2026-12-02",
+    "title": "AI Proof of Concept: How to Run One That Reaches Production",
+    "description": "An AI proof of concept is a short build that tests one AI job on your own data, inside your own systems, against a number agreed before it starts. IDC found 4 of every 33 reach production. The seven steps, the week plan, the red flags and when to bring in an FDE. By Hayat Amin.",
+    "date": "2026-12-02",
+    "category": "Founder Q&A",
+    "hero": "/ai-proof-of-concept-2026-12-02.jpg"
   }
 ]
