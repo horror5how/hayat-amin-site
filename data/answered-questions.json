@@ -274,5 +274,11 @@
     "slug": "which-procurement-work-should-i-hand-to-ai-agents-first-2026-12-01",
     "date": "2026-12-01",
     "pillar": "ai-operations"
+  },
+  {
+    "question": "How do you transform a finance function with AI without a transformation programme?",
+    "slug": "ai-finance-transformation",
+    "date": "2026-12-02",
+    "pillar": "ai-for-cfos"
   }
 ]

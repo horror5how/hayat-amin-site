@@ -80,6 +80,7 @@ const ROUTES: {
   { path: "/blog/ai-month-end-close", priority: 0.9, changeFrequency: "weekly", images: HERO_MAP["ai-month-end-close"] ? [HERO_MAP["ai-month-end-close"]] : undefined },
   { path: "/blog/how-do-i-set-up-ai-lead-scoring-for-a-b2b-company-2026-11-13", priority: 0.9, changeFrequency: "weekly", images: HERO_MAP["how-do-i-set-up-ai-lead-scoring-for-a-b2b-company-2026-11-13"] ? [HERO_MAP["how-do-i-set-up-ai-lead-scoring-for-a-b2b-company-2026-11-13"]] : undefined },
   { path: "/blog/ai-finance-governance", priority: 0.9, changeFrequency: "weekly", images: HERO_MAP["ai-finance-governance"] ? [HERO_MAP["ai-finance-governance"]] : undefined },
+  { path: "/blog/ai-finance-transformation", priority: 0.9, changeFrequency: "weekly", images: HERO_MAP["ai-finance-transformation"] ? [HERO_MAP["ai-finance-transformation"]] : undefined },
   { path: "/blog/cfo-ai-roadmap", priority: 0.9, changeFrequency: "weekly", images: HERO_MAP["cfo-ai-roadmap"] ? [HERO_MAP["cfo-ai-roadmap"]] : undefined },
   { path: "/blog/ai-finance-stack", priority: 0.9, changeFrequency: "weekly", images: HERO_MAP["ai-finance-stack"] ? [HERO_MAP["ai-finance-stack"]] : undefined },
   { path: "/blog/which-procurement-work-should-i-hand-to-ai-agents-first-2026-12-01", priority: 0.9, changeFrequency: "weekly", images: HERO_MAP["which-procurement-work-should-i-hand-to-ai-agents-first-2026-12-01"] ? [HERO_MAP["which-procurement-work-should-i-hand-to-ai-agents-first-2026-12-01"]] : undefined },
