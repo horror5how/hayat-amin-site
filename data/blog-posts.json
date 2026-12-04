@@ -1434,5 +1434,13 @@
     "date": "2026-12-03",
     "category": "Founder Q&A",
     "hero": "/portraits-hayat/hayat-amin-keynote.jpg"
+  },
+  {
+    "slug": "ai-implementation-challenges-2026-12-04",
+    "title": "AI Implementation Challenges: The 9 That Stall a Company, and the Fix for Each",
+    "description": "The 9 AI implementation challenges that stop a project between the demo and production, from a problem nobody wrote down to systems that don't talk and no owner after go live. RAND puts AI project failure above 80%. The check and the fix for each, and when to bring in a forward deployed engineer. By Hayat Amin.",
+    "date": "2026-12-04",
+    "category": "Founder Q&A",
+    "hero": "/ai-implementation-challenges-2026-12-04.jpg"
   }
 ]
