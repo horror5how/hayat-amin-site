@@ -1,5 +1,13 @@
 [
   {
+    "slug": "who-should-own-ai-in-a-mid-size-company-2026-12-05",
+    "title": "Who Should Own AI in a Mid-Size Company?",
+    "description": "One executive who already runs a budget and a set of controls should own AI, usually the CFO or the COO, with a named owner for each agent underneath. The owner test, the 3 roles to keep apart, the monthly number and when to hire, by Hayat Amin, a three-time exited CFO and AI operations specialist.",
+    "date": "2026-12-05",
+    "category": "Founder Q&A",
+    "hero": "/portraits-hayat/hayat-amin-portfolio-pic.jpg"
+  },
+  {
     "slug": "ai-finance-agents-controls",
     "title": "Controls for Finance Agents: What a Human Signs Off",
     "description": "A human signs off anything a finance agent does that moves money, changes the ledger, leaves the company or changes the agent's own rules. The agent works alone on reading, matching and drafting, with a 10% weekly sample and money thresholds, not confidence scores. The five tier sign-off matrix, by Hayat Amin, a three-time exited CFO and AI operations specialist.",
