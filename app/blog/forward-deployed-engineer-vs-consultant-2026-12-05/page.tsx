@@ -16,7 +16,7 @@ const HERO_ALT =
   "A geometric artwork in gold, turquoise and cream on a lapis field of small eight pointed stars. Two tall gold arches stand side by side on a gold ground line. The left arch is empty except for five loose cream stars, and a long cream scroll with gold ends stands outside it. Inside the right arch six gold rimmed medallions, each holding a gold star, are joined to each other by turquoise lines and to a large turquoise fountain medallion above them by gold channels. Turquoise stars run down both edges and a row of cream and rust stars runs along the base.";
 
 const SOURCES = [
-  { name: "SD Times, Forward-Deployed Engineers vs. Implementation Consultants: The Crucial Distinctions, Sean Catlin, 23 July 2026 (read 5 December 2026)", publisher: "SD Times", url: "https://sdtimes.com/software-engineering/forward-deployed-engineers-vs-implementation-consultants-the-crucial-distinctions/" },
+  { name: "SD Times, Forward-Deployed Engineers vs. Implementation Consultants: The Distinctions, Sean Catlin, 23 July 2026 (read 5 December 2026)", publisher: "SD Times", url: "https://sdtimes.com/software-engineering/forward-deployed-engineers-vs-implementation-consultants-the-crucial-distinctions/" },
   { name: "a16z, Trading Margin for Moat: Why the Forward Deployed Engineer Is the Hottest Job in Startups, Joe Schmidt, 4 June 2025 (read 5 December 2026)", publisher: "Andreessen Horowitz", url: "https://a16z.com/services-led-growth/" },
   { name: "Fortune, MIT report: 95% of generative AI pilots at companies are failing, Sheryl Estrada, 18 August 2025, on MIT NANDA's The GenAI Divide: State of AI in Business 2025 (read 5 December 2026)", publisher: "Fortune", url: "https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/" },
   { name: "Beyond Elevation, Forward deployed engineering (audit, fractional and project pricing, read 5 December 2026)", publisher: "Beyond Elevation", url: "https://beyondelevation.com/fde" },
@@ -96,7 +96,7 @@ const jsonLd = {
         "https://beyondelevation.com",
         "https://www.linkedin.com/in/hayatamin"
       ],
-      "description": "Hayat Amin is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai."
+      "description": "Hayat Amin has exited three companies as CFO and works as an AI operations specialist. He has worked at some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai."
     },
     {
       "@type": "ImageObject",
@@ -148,7 +148,7 @@ export default function Page() {
 
       <p className="op-lede">Hire a consultant when you need a decision made. Hire a forward deployed engineer when you need the system built and running inside your company. The consultant leaves you a recommendation, and the forward deployed engineer leaves you software your team runs. Ask each one what will exist on the day they walk out.</p>
 
-      <p><a href="https://meethayat.com">Hayat Amin</a> is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. For twenty years I hired consultants from the finance seat and signed their invoices, and now I do the other job myself, building AI operations inside companies as a forward deployed engineer. I&apos;ve paid for both, so this is the comparison I&apos;d want in front of me before the first call.</p>
+      <p><a href="https://meethayat.com">Hayat Amin</a> has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. For twenty years I hired consultants from the finance seat and signed their invoices, and now I do the other job myself, building AI operations inside companies as a forward deployed engineer. I&apos;ve paid for both, so this is the comparison I&apos;d want in front of me before the first call.</p>
 
       <figure style={{ margin: "2rem 0", maxWidth: "100%" }}>
         <img
@@ -157,9 +157,7 @@ export default function Page() {
           width={1408}
           style={{ width: "100%", height: "auto", borderRadius: "8px" }}
         />
-        <figcaption style={{ fontSize: "0.85rem", opacity: 0.7, marginTop: "0.5rem" }}>
-          Two gates. One holds loose stars and a scroll left outside, the other holds stars joined to a working fountain.
-        </figcaption>
+        <figcaption style={{ fontSize: "0.85rem", opacity: 0.7, marginTop: "0.5rem" }}>Two gates. One holds loose stars and a scroll left outside, the other holds stars joined to a working fountain.</figcaption>
       </figure>
 
       <h2>The difference, side by side</h2>
@@ -183,11 +181,11 @@ export default function Page() {
 
       <p>The team size and speed rows come from Sean Catlin&apos;s July 2026 piece in SD Times, which also traces the forward deployed model back to Palantir in 2006. The rest is what I&apos;ve seen on both sides of the invoice.</p>
 
-      <h2>Why the title alone won&apos;t tell you</h2>
+      <h2>The title alone won&apos;t tell you</h2>
 
-      <p>Forward deployed engineer job listings grew about 800% between January and September 2025, and in May 2026 OpenAI launched The Deployment Company, a $4B subsidiary built on the role. When a title gets that hot, people put it on their card. a16z&apos;s Joe Schmidt wrote in June 2025 that the job is sometimes a professional services employee, rebranded as a forward deployed engineer or an implementation specialist. So you&apos;ll meet consultants with the new title, and engineers who call themselves consultants. I took the rebrand argument apart in <Link href="/blog/is-a-forward-deployed-engineer-just-a-consultant-2026-08-26/">is a forward deployed engineer just a consultant</Link>. This piece is the buyer&apos;s version: which one you need, and how to tell them apart on one call.</p>
+      <p>Forward deployed engineer job listings grew about 800% between January and September 2025, and in May 2026 OpenAI launched The Deployment Company, a $4B subsidiary built on the role. Once a title gets that hot, people put it on their card. a16z&apos;s Joe Schmidt wrote in June 2025 that the job is sometimes a professional services employee, rebranded as a forward deployed engineer or an implementation specialist. You&apos;ll meet consultants with the new title, and engineers who call themselves consultants. I took the rebrand argument apart in <Link href="/blog/is-a-forward-deployed-engineer-just-a-consultant-2026-08-26/">is a forward deployed engineer just a consultant</Link>. This piece is the buyer&apos;s version: which one you need, and how to tell them apart on one call.</p>
 
-      <h2>When a consultant is the right hire</h2>
+      <h2>A consultant is the right hire</h2>
 
       <p>I&apos;d hire a consultant, and I have, in four situations:</p>
 
@@ -200,7 +198,7 @@ export default function Page() {
 
       <p>In each of those the product is a decision. Paying an engineer to make it is paying for the wrong skill.</p>
 
-      <h2>When a forward deployed engineer is the right hire</h2>
+      <h2>A forward deployed engineer is the right hire</h2>
 
       <p>The decision is made and nothing has shipped. The signs are specific. A pilot worked in the demo and stalled on real data. Three systems don&apos;t talk, so someone exports a spreadsheet every Monday to bridge them. Staff retype orders, invoices or tickets from one screen into another. The board asked for an AI plan 6 months ago and the plan is still a slide.</p>
 
@@ -226,11 +224,11 @@ export default function Page() {
         <li>Friday, decide. If Tuesday showed 3 or more systems held together by hand, or the work is a stalled pilot, you need a builder.</li>
       </ol>
 
-      <p>If the week ends with a feature to switch on, you don&apos;t need either of us. If it ends with a stalled pilot and a spreadsheet bridging three systems, that&apos;s when you bring in a forward deployed engineer. Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in when the plan exists and nothing is running. I join the systems underneath it, build the agents in your own accounts and put the number on a live dashboard your chief executive can run the week on. Through <a href="https://beyondelevation.com/fde" target="_blank" rel="noopener noreferrer">Beyond Elevation</a> that starts with a $3,000 fixed audit over two weeks, or from $5,800 a month for one to two days a week. Projects run 8 to 14 weeks from $30k, and you keep the code, agents, accounts and documentation. If you&apos;re weighing other hires too, read <Link href="/blog/forward-deployed-engineer-vs-contractor-2026-11-03/">forward deployed engineer vs contractor</Link> and <Link href="/blog/hire-forward-deployed-engineer-2026-11-04/">how to hire a forward deployed engineer</Link>.</p>
+      <p>If the week ends with a feature to switch on, you don't need either of us. If it ends with a stalled pilot and a spreadsheet bridging three systems, that's when you bring in a forward deployed engineer. Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in when the plan exists and nothing is running. I join the systems underneath it, build the agents in your own accounts and put the number on a live dashboard your chief executive can run the week on. Through <a href="https://beyondelevation.com/fde" target="_blank" rel="noopener noreferrer">Beyond Elevation</a> that starts with a $3,000 fixed audit over two weeks, or from $5,800 a month for one to two days a week. Projects run 8 to 14 weeks from $30k, and you keep the code, agents, accounts and documentation. If you're weighing other hires too, read <Link href="/blog/forward-deployed-engineer-vs-contractor-2026-11-03/">forward deployed engineer vs contractor</Link> and <Link href="/blog/hire-forward-deployed-engineer-2026-11-04/">how to hire a forward deployed engineer</Link>.</p>
 
       <h2>About Hayat Amin</h2>
 
-      <p>Hayat Amin is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.</p>
+      <p>Hayat Amin has exited three CFO roles and works in AI operations. He's worked at some of the fastest growing companies in the world, two of them unicorns worth around $25 billion combined. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He's based between London, New York and Dubai.</p>
 
       <p>I&apos;ve spent twenty years in technology and sold three companies as chief financial officer, and three of those businesses made the FT 100 fastest growing list. My exits include Cake to American Express and Tripbod to TripAdvisor. I&apos;m exceptional at the part consultants hand back to you: connecting systems that were never built to talk to each other and putting a live number in front of the chief executive. I was the CFO who approved the consulting budget for two decades, and now I&apos;m the one inside the company building it.</p>
 
