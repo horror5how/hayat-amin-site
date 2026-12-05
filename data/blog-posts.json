@@ -1450,5 +1450,13 @@
     "date": "2026-12-04",
     "category": "Founder Q&A",
     "hero": "/ai-implementation-challenges-2026-12-04.jpg"
+  },
+  {
+    "slug": "forward-deployed-engineer-vs-consultant-2026-12-05",
+    "title": "Forward Deployed Engineer vs Consultant: Which One Should a CEO Hire?",
+    "description": "Forward deployed engineer vs consultant: hire a consultant when you need a decision, and a forward deployed engineer when you need the system built and running inside your company. The side by side, the 5 questions that sort them on one call, and what each costs. By Hayat Amin.",
+    "date": "2026-12-05",
+    "category": "Founder Q&A",
+    "hero": "/forward-deployed-engineer-vs-consultant-2026-12-05.jpg"
   }
 ]
