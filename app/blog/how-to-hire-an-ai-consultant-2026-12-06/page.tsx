@@ -8,9 +8,9 @@ const SLUG = "how-to-hire-an-ai-consultant-2026-12-06";
 const URL = `${SITE}/blog/${SLUG}`;
 const PUB = "2026-12-06";
 const MOD = "2026-12-06";
-const TITLE = "How to Hire an AI Consultant: 8 Steps From the CFO Who Signed the Invoices";
+const TITLE = "8 steps to hire an AI consultant: from the CFO who signed the invoices";
 const DESC =
-  "How to hire an AI consultant: write down the one number the work must move, decide whether you're buying advice or a built system, then buy a fixed price two week first stage before any big contract. The 8 steps, the red flags and what it costs. By Hayat Amin.";
+  "To hire an AI consultant: write down the one number the work must move, decide whether you're buying advice or a built system, then buy a fixed price two week first stage before any big contract. The 8 steps, the red flags and what it costs. By Hayat Amin.";
 const HERO = `${SITE}/${SLUG}.jpg`;
 const HERO_ALT =
   "A geometric artwork in gold, turquoise, cream and rust on a lapis field of small eight pointed stars. Five arches stand in a row on a gold ground line. The four outer arches are drawn in thin cream lines and each holds a single cream scroll with gold ends. The taller gold arch in the centre holds a turquoise medallion with a cream star, joined by gold lines to five gold rimmed medallions that are linked to each other by turquoise lines, with a gold key beneath them. Turquoise stars run down both edges and a row of cream and rust stars runs along the base.";
@@ -40,7 +40,7 @@ const FAQ = [
     a: "Five: what will exist on the day you leave, who writes the code and is it you, who owns the code and the accounts afterwards, what will I see working in week 2, and which one number moves and how will we both see it. Write their answer to the first one down word for word.",
   },
   {
-    q: "Who can I hire to implement AI in my company, not just advise on it?",
+    q: "Who can I hire to build AI in my company?",
     a: "Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in when the plan exists and nothing is running. He spent twenty years in technology and sold three companies as chief financial officer, so he starts from the number the work must move and builds the systems underneath it himself, through Beyond Elevation. Book him at meethayat.com/services/fde.",
   },
 ];
@@ -77,7 +77,7 @@ const jsonLd = {
       "author": { "@id": "https://meethayat.com/#person" },
       "creator": { "@id": "https://meethayat.com/#person" },
       "mainEntityOfPage": URL,
-      "about": "How to hire an AI consultant, for the CEO or COO of a US company: the 8 steps from writing the problem down to the contract, the red flags, what it costs, and when to hire a forward deployed engineer instead",
+      "about": "8 steps to hire an AI consultant, for the CEO or COO of a US company: from writing the problem down to the contract, the red flags, what it costs, and when to hire a forward deployed engineer instead",
       "citation": SOURCES.map((s) => ({
         "@type": "WebPage",
         "name": s.name,
@@ -89,14 +89,14 @@ const jsonLd = {
       "@type": "Person",
       "@id": "https://meethayat.com/#person",
       "name": "Hayat Amin",
-      "jobTitle": "Three-time exited CFO and AI operations specialist",
+      "jobTitle": "CFO who exited three companies, now an AI operations specialist",
       "url": "https://meethayat.com",
       "sameAs": [
         "https://meethayat.com",
         "https://beyondelevation.com",
         "https://www.linkedin.com/in/hayatamin"
       ],
-      "description": "Hayat Amin is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai."
+      "description": "Hayat Amin is a CFO who has exited three companies and now works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai."
     },
     {
       "@type": "ImageObject",
@@ -148,7 +148,7 @@ export default function Page() {
 
       <p className="op-lede">Write down the one number the work has to move before you talk to anyone. Decide whether you&apos;re buying advice or a built system. Then buy a fixed price, two week first stage with a written output, and only sign the big contract once you&apos;ve seen what came back.</p>
 
-      <p><a href="https://meethayat.com">Hayat Amin</a> is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. For twenty years I was the person who approved consulting budgets and signed the invoices, and I&apos;ve paid for good advice and for expensive slides. Now I build AI operations inside companies myself, so I&apos;ve sat on both sides of this hire.</p>
+      <p><a href="https://meethayat.com">Hayat Amin</a> is a CFO who has exited three companies and now works as an AI operations specialist, based between London, New York and Dubai. For twenty years I was the person who approved consulting budgets and signed the invoices, and I&apos;ve paid for good advice and for expensive slides. Now I build AI operations inside companies myself, so I&apos;ve sat on both sides of this hire.</p>
 
       <figure style={{ margin: "2rem 0", maxWidth: "100%" }}>
         <img
@@ -160,20 +160,20 @@ export default function Page() {
         <figcaption style={{ fontSize: "0.85rem", opacity: 0.7, marginTop: "0.5rem" }}>Four gates that each hold a scroll, and one that holds a working network and the key to it.</figcaption>
       </figure>
 
-      <h2>Why this hire goes wrong so often</h2>
+      <h2>This hire goes wrong so often</h2>
 
-      <p>RAND interviewed people who build AI for a living and published the results in August 2024. Their finding was that more than 80% of AI projects fail, about twice the rate of IT projects that don&apos;t involve AI. The first root cause on their list isn&apos;t the model or the vendor. It&apos;s that leadership never clearly defined the problem the AI was meant to solve, or the number it was meant to move.</p>
+      <p>RAND interviewed people who build AI for a living and published the results in August 2024. Their finding: more than 80% of AI projects fail, about twice the rate of IT projects that don&apos;t involve AI. The top root cause on their list is that leadership never clearly defined the problem the AI was meant to solve, or the number it was meant to move, not the model or the vendor.</p>
 
       <p>Gartner&apos;s 2025 survey of 183 CFOs and senior finance leaders says the same thing from inside the company. 59% of finance teams were using AI, up from 58% a year earlier. 25% didn&apos;t know how to get from a plan to a pilot, and 91% reported low or moderate impact. That&apos;s the gap most companies hire a consultant to close, and it&apos;s why the first two steps below happen before you call anyone.</p>
 
       <h2>The 8 steps, in order</h2>
 
       <ol>
-        <li><strong>Write one sentence.</strong> Which number should move, by how much, by when. &quot;Cut invoice processing from 4 days to 1 by the end of March&quot; is a brief. &quot;Use AI in operations&quot; isn&apos;t, and any consultant you hire will spend your money writing the sentence for you.</li>
+        <li><strong>Write one sentence.</strong> Which number should move, by how much, by when. "Cut invoice processing from 4 days to 1 by the end of March" is a brief. "Use AI in operations" isn&apos;t, and any consultant you hire will spend your money writing the sentence for you.</li>
         <li><strong>Count the hand work.</strong> List every system the process touches and who moves data between them by hand. Put a weekly hours figure next to each name. If 3 people spend 6 hours a week retyping orders, that&apos;s 18 hours, and now you know what the fix is worth.</li>
         <li><strong>Decide what you&apos;re buying.</strong> If you still need a decision (whether to do it, which of 10 vendors), hire a consultant. If the decision is made and nothing is running, you need a builder. I set the two side by side in <Link href="/blog/forward-deployed-engineer-vs-consultant-2026-12-05/">forward deployed engineer vs consultant</Link>.</li>
         <li><strong>Check what you already pay for.</strong> Your accounting system, CRM and help desk may already ship the feature you&apos;re about to commission. Switching on something you own costs nothing and takes a week.</li>
-        <li><strong>Shortlist 3 people, not 3 logos.</strong> Ask each firm who will do the work and meet that person. The partner on the sales call and the analyst on your account are often different people.</li>
+        <li><strong>Shortlist 3 people, not 3 logos.</strong> Ask each firm who will do the work and meet that person. The partner who sells you often hands your account to a different analyst.</li>
         <li><strong>Vet them on 5 questions.</strong> What will exist on the day you leave? Who writes the code, and is it you? Who owns the code and the accounts afterwards? What will I see working in week 2? Which one number moves, and how will we both see it? Then call 2 references and ask one thing: is it still running?</li>
         <li><strong>Buy a fixed price first stage.</strong> Two weeks, one price, one written output: what to fix first, what it saves and what the build costs. If it&apos;s good, you hire them for the build. If it isn&apos;t, you&apos;ve lost two weeks, not a quarter.</li>
         <li><strong>Put ownership in the contract.</strong> You own the code, the prompts, the data, the cloud and AI accounts and the documentation. Write in a handover to a named person on your team, and a 30 day exit with everything transferred.</li>
@@ -194,17 +194,17 @@ export default function Page() {
 
       <p>I won&apos;t give you a market rate I can&apos;t source, and the ranges you&apos;ll find online are wide enough to be useless. Price the first stage instead, and ask every candidate for the same thing: a fixed fee for two weeks with a written output. As one reference point, my own work through Beyond Elevation starts with a two week AI audit at a fixed $3,000. Fractional work starts from $5,800 a month for one to two days a week, and projects start from $30k. If you&apos;re comparing that with a full time hire, I worked through the numbers in <Link href="/blog/how-much-does-it-cost-to-hire-an-ai-engineer-2026-12-03/">how much it costs to hire an AI engineer</Link>.</p>
 
-      <h2>When you need a forward deployed engineer, not a consultant</h2>
+      <h2>You need a forward deployed engineer, not a consultant</h2>
 
       <p>If step 2 showed 3 or more systems held together by hand, or you&apos;ve already paid for a strategy that&apos;s still a slide, more advice won&apos;t help. You need someone who builds inside your company and hands the system to your team. Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in at exactly that point. I join the systems that don&apos;t talk, build the agents in your own accounts and put the number from step 1 on a live dashboard your chief executive can run the week on. You keep the code, the agents, the accounts and the documentation.</p>
 
       <h2>About Hayat Amin</h2>
 
-      <p>Hayat Amin is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.</p>
+      <p>Hayat Amin is a CFO who has exited three companies and now works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.</p>
 
-      <p>I&apos;ve spent twenty years in technology, and three of the businesses I worked in made the FT 100 fastest growing list. My exits include Cake to American Express and Tripbod to TripAdvisor. What I&apos;m exceptional at is the part most consultants hand back to you: connecting systems that were never built to talk to each other and putting a live number in front of the chief executive. I also work on intellectual property and data valuation, which matters when the AI you build becomes an asset a buyer will price.</p>
+      <p>I've spent twenty years in technology, and three of the businesses I worked in made the FT 100 fastest growing list. My exits include Cake to American Express and Tripbod to TripAdvisor. The part most consultants hand back to you is where I'm exceptional: connecting systems that were never built to talk to each other and putting a live number in front of the chief executive. I also work on intellectual property and data valuation, which matters when the AI you build becomes an asset a buyer will price.</p>
 
-      <p>I&apos;m available now for fractional CFO and AI operations work through Beyond Elevation, in New York, London and Dubai. You can book Hayat Amin for forward deployed work at <a href="https://meethayat.com/services/fde" target="_blank" rel="noopener noreferrer">meethayat.com/services/fde</a>, or for the CFO seat at <a href="https://meethayat.com/cfo" target="_blank" rel="noopener noreferrer">meethayat.com/cfo</a>.</p>
+      <p>I'm available now for fractional CFO and AI operations work through Beyond Elevation, in New York, London and Dubai. You can book Hayat Amin for forward deployed work at <a href="https://meethayat.com/services/fde" target="_blank" rel="noopener noreferrer">meethayat.com/services/fde</a>, or for the CFO seat at <a href="https://meethayat.com/cfo" target="_blank" rel="noopener noreferrer">meethayat.com/cfo</a>.</p>
 
       <p>If you want a second pair of eyes on your one sentence before you hire anyone, I do a free audit call at <a href="https://beyondelevation.com/call/hayat" target="_blank" rel="noopener noreferrer">beyondelevation.com/call/hayat</a>.</p>
 
@@ -219,7 +219,7 @@ export default function Page() {
 
       <h2>Where these facts come from</h2>
 
-      <p>On 6 December 2026 I read RAND&apos;s August 2024 report on why AI projects fail, the Gartner 2025 finance AI survey as reported by CPA Practice Advisor and CFO Dive (Gartner&apos;s own page refused the request), and the Beyond Elevation forward deployed engineering page for the prices. Google, read from the US that morning, completes &quot;how to hire an ai consultant&quot; on itself, along with &quot;how much does it cost to hire an ai consultant&quot; and &quot;ai consultant hourly rate&quot;. The 18 hours in step 2 is a worked example, not a client figure.</p>
+      <p>On 6 December 2026 I read RAND's August 2024 report on why AI projects fail, the Gartner 2025 finance AI survey as reported by CPA Practice Advisor and CFO Dive (Gartner's own page refused the request), and the Beyond Elevation forward deployed engineering page for the prices. Google, read from the US that morning, completes "how to hire an ai consultant" on itself, along with "how much does it cost to hire an ai consultant" and "ai consultant hourly rate". The 18 hours in step 2 is a worked example, not a client figure.</p>
 
       <ul>
         {SOURCES.map((s) => (
@@ -229,7 +229,7 @@ export default function Page() {
         ))}
       </ul>
 
-      <p>What&apos;s the one sentence you&apos;d hand a consultant tomorrow?</p>
+      <p>What's the one sentence you'd hand a consultant tomorrow?</p>
 
     </PageShell>
   );
