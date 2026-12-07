@@ -1,0 +1,335 @@
+/* Reading layout for blog article pages (/blog/<slug>).
+   Everything is scoped under .reading, which app/blog/ReadingWrap.tsx adds on
+   article routes only, so the /blog index and the rest of the site keep the
+   page-shell look. Posts are not edited: these rules restyle the markup every
+   post already renders through PageShell. !important appears only where a
+   post carries an inline style that has to be overridden. */
+
+.reading {
+  --rd-text: #1f1f1f;
+  --rd-muted: #6b6b6b;
+  --rd-line: #e6e6e6;
+  --rd-soft: #f6f6f4;
+  --rd-accent: var(--orange, #0c4243);
+  --rd-serif: var(--font-reading), Georgia, "Times New Roman", serif;
+  --rd-sans: var(--sans, system-ui, sans-serif);
+  background: #fff;
+  color: var(--rd-text);
+  min-height: 100vh;
+}
+
+/* ---------- header and footer, kept but quiet ---------- */
+.reading .op-mast {
+  position: static;
+  background: #fff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-bottom: 1px solid var(--rd-line);
+}
+.reading .op-mast-inner { padding-top: 12px; padding-bottom: 12px; }
+
+.reading .op-footer {
+  background: #fff;
+  color: var(--rd-text);
+  border-top: 1px solid var(--rd-line);
+  padding: 40px 0 24px;
+}
+.reading .op-footer p { color: var(--rd-muted); }
+.reading .op-footer-cols .op-footer-h { color: var(--rd-muted); }
+.reading .op-footer-cols a { color: #333; }
+.reading .op-footer-bot { border-top-color: var(--rd-line); color: var(--rd-muted); }
+.reading .op-footer-bot a { color: #333; }
+.reading .op-footer a:hover { color: var(--rd-accent); }
+
+/* ---------- the column ---------- */
+.reading .op-page { padding: 32px 0 72px; }
+.reading .op-page-inner {
+  max-width: 768px; /* 728px of text plus 20px padding each side */
+  padding: 0 20px;
+  font-family: var(--rd-serif);
+  font-size: 20px;
+  line-height: 1.6;
+  color: var(--rd-text);
+  overflow-wrap: break-word;
+}
+.reading .op-page-inner > *,
+.reading .op-article > * { max-width: none; }
+
+.reading .op-crumb {
+  font-family: var(--rd-sans);
+  font-size: 13px;
+  color: var(--rd-muted);
+  margin-bottom: 28px;
+}
+.reading .op-page .op-crumb ol { padding: 0; margin: 0; }
+.reading .op-page .op-crumb li {
+  padding: 0; margin: 0; font-size: 13px; line-height: 1.4; color: var(--rd-muted);
+}
+.reading .op-page .op-crumb a { color: var(--rd-muted); text-decoration: none; border: 0; }
+.reading .op-page .op-crumb a:hover { color: var(--rd-accent); }
+/* The last crumb repeats the title that sits right under it. */
+.reading .op-crumb li:last-child { display: none; }
+.reading .op-crumb li:nth-last-child(2)::after { content: none; }
+
+/* ---------- post header ---------- */
+.reading .op-page .op-eyebrow {
+  display: block;
+  font-family: var(--rd-sans);
+  font-size: 13px; font-weight: 600; letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--rd-accent);
+  margin: 0 0 14px;
+}
+.reading .op-page h1 {
+  font-family: var(--rd-sans);
+  font-size: 40px; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em;
+  color: #111;
+  margin: 0 0 16px;
+  max-width: none;
+  text-wrap: balance;
+}
+.reading .op-page .op-lede {
+  font-family: var(--rd-sans);
+  font-size: 21px; line-height: 1.45; font-weight: 400;
+  color: var(--rd-muted);
+  margin: 0 0 32px;
+  max-width: none;
+}
+.reading .op-page .op-lede a { color: inherit; }
+
+/* Byline row: round photo and name, closed by a thin divider. Posts have no
+   byline element at the top, so it hangs off the subtitle (or off the title
+   when a post has no subtitle). The date stays in the label above the title. */
+.reading .op-page-inner > .op-lede,
+.reading .op-page-inner:not(:has(> .op-lede)) > h1 {
+  position: relative;
+  padding-bottom: 76px;
+  border-bottom: 1px solid var(--rd-line);
+}
+.reading .op-page-inner:not(:has(> .op-lede)) > h1 { margin-bottom: 32px; }
+.reading .op-page-inner > .op-lede::before,
+.reading .op-page-inner:not(:has(> .op-lede)) > h1::before {
+  content: "";
+  position: absolute; left: 0; bottom: 18px;
+  width: 40px; height: 40px;
+  border-radius: 50% !important; /* globals.css squares every corner by default */
+  background: #ddd url("/authors/hayat-amin/hayat-amin-avatar-120.jpg") center / cover no-repeat;
+}
+.reading .op-page-inner > .op-lede::after,
+.reading .op-page-inner:not(:has(> .op-lede)) > h1::after {
+  content: "Hayat Amin";
+  position: absolute; left: 52px; bottom: 18px;
+  font-family: var(--rd-sans);
+  font-size: 15px; font-weight: 600; line-height: 40px; letter-spacing: 0;
+  color: #111;
+}
+
+/* ---------- body copy ---------- */
+.reading .op-page p,
+.reading .op-page li {
+  font-size: inherit; line-height: 1.6; color: var(--rd-text);
+}
+.reading .op-page p { margin: 0 0 1.2em; max-width: none; }
+.reading .op-page ul,
+.reading .op-page ol { padding-left: 1.3em; margin: 0 0 1.4em; max-width: none; }
+.reading .op-page li { margin-bottom: 0.5em; padding-left: 0.2em; }
+.reading .op-page li > ul,
+.reading .op-page li > ol { margin: 0.5em 0 0; }
+.reading .op-page strong { font-weight: 600; }
+
+.reading .op-page h2,
+.reading .op-page h3,
+.reading .op-page h4 {
+  font-family: var(--rd-sans);
+  color: #111;
+  max-width: none;
+}
+.reading .op-page h2 {
+  font-size: 28px; font-weight: 700; line-height: 1.25; letter-spacing: -0.015em;
+  margin: 2em 0 0.6em;
+}
+.reading .op-page h3 {
+  font-size: 22px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em;
+  margin: 1.8em 0 0.5em;
+}
+.reading .op-page h4 { font-size: 19px; font-weight: 700; line-height: 1.35; margin: 1.6em 0 0.4em; }
+/* Imported posts repeat the title as an h1 inside the body: show it as a section heading. */
+.reading .op-article h1 {
+  font-size: 28px; line-height: 1.25; letter-spacing: -0.015em; margin: 2em 0 0.6em;
+}
+
+.reading .op-page a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.reading .op-page a:hover { color: var(--rd-accent); }
+
+.reading .op-page blockquote {
+  margin: 1.6em 0;
+  padding: 0.1em 0 0.1em 1.1em;
+  border-left: 3px solid var(--rd-accent);
+  color: #333;
+  font-style: italic;
+}
+.reading .op-page blockquote p:last-child { margin-bottom: 0; }
+
+.reading .op-page hr {
+  border: 0; border-top: 1px solid var(--rd-line);
+  margin: 2.4em 0;
+}
+.reading .op-page code {
+  font-family: var(--mono, ui-monospace, monospace);
+  font-size: 0.85em; background: var(--rd-soft); padding: 0.1em 0.35em; border-radius: 4px;
+}
+
+/* ---------- images and figures ---------- */
+.reading .op-page-inner img {
+  display: block;
+  width: 100% !important; max-width: 100%; height: auto !important;
+  border-radius: 6px !important;
+}
+.reading .op-page-inner figure { margin: 2em 0 !important; max-width: none !important; }
+.reading .op-page-inner figcaption {
+  font-family: var(--rd-sans);
+  font-size: 14px !important; line-height: 1.45;
+  color: var(--rd-muted);
+  opacity: 1 !important;
+  text-align: center;
+  margin-top: 10px !important;
+}
+.reading .op-article p > img { margin: 2em 0; }
+.reading .op-article p:has(> img:only-child) { margin: 0; }
+
+/* ---------- tables ---------- */
+.reading .op-page-inner table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  margin: 1.6em 0 !important;
+  font-family: var(--rd-sans);
+  font-size: 15.5px !important;
+  line-height: 1.45;
+}
+.reading .op-page-inner th,
+.reading .op-page-inner td {
+  padding: 10px 12px 10px 0 !important;
+  text-align: left;
+  vertical-align: top;
+  border: 0 !important;
+  border-bottom: 1px solid var(--rd-line) !important;
+  font-size: inherit; line-height: inherit; color: var(--rd-text);
+}
+.reading .op-page-inner th {
+  font-weight: 600; color: #111;
+  border-bottom: 1px solid #bdbdbd !important;
+}
+.reading .op-page-inner td p { margin: 0; font-size: inherit; line-height: inherit; }
+
+/* ---------- summary callout ("In short", "Key takeaways") ----------
+   ReadingWrap.tsx tags the heading and the list or paragraph under it. */
+.reading .op-page h2.rd-callout-head {
+  background: var(--rd-soft);
+  margin: 2em 0 0;
+  padding: 22px 24px 6px;
+  font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--rd-muted);
+}
+.reading .op-page .rd-callout-body {
+  background: var(--rd-soft);
+  margin: 0 0 1.6em;
+  padding: 8px 24px 20px;
+}
+.reading .op-page ul.rd-callout-body,
+.reading .op-page ol.rd-callout-body { padding-left: 46px; }
+.reading .op-page .rd-callout-body li:last-child { margin-bottom: 0; }
+.reading .ps-tldr {
+  background: var(--rd-soft);
+  padding: 22px 24px 6px; margin: 2em 0;
+}
+.reading .op-page .ps-tldr h2 {
+  margin: 0 0 10px; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--rd-muted);
+}
+
+/* ---------- FAQ ---------- */
+.reading .op-faq details { border-top: 1px solid var(--rd-line); padding: 16px 0; }
+.reading .op-faq details:last-child { border-bottom: 1px solid var(--rd-line); }
+.reading .op-faq summary {
+  font-family: var(--rd-sans); font-size: 18px; font-weight: 600; color: #111;
+}
+.reading .op-faq details[open] summary { color: var(--rd-accent); }
+.reading .op-faq p { margin: 10px 0 0; }
+
+/* ---------- end of post ---------- */
+.reading .op-cta-block {
+  margin: 3em 0 0;
+  padding: 2em 0 0;
+  border-radius: 0;
+  border-top: 1px solid var(--rd-line);
+  background: none;
+  color: var(--rd-text);
+}
+.reading .op-page .op-cta-block h2 { color: #111; margin: 0 0 0.4em; font-size: 24px; }
+.reading .op-page .op-cta-block p { color: var(--rd-text); margin: 0 0 1em; }
+.reading .op-page .op-cta-block > a {
+  display: inline-block;
+  font-family: var(--rd-sans); font-size: 16px; font-weight: 600;
+  padding: 12px 24px; border-radius: 6px;
+  background: var(--rd-accent); color: #fff !important;
+  text-decoration: none;
+}
+.reading .op-page .op-cta-block > a:hover { background: #111; color: #fff !important; }
+.reading .op-page .op-cta-block p a {
+  color: inherit !important; background: none;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
+}
+.reading .op-page .op-cta-block p a:hover { color: var(--rd-accent) !important; }
+
+.reading .op-page .op-byline {
+  font-family: var(--rd-sans);
+  font-size: 14px; color: var(--rd-muted);
+  margin: 3em 0 0 !important; padding-top: 1.2em;
+  border-top: 1px solid var(--rd-line);
+}
+.reading .op-page .op-byline a { color: #111; }
+
+/* Card grids, where a post uses them, drop to a plain list in the column. */
+.reading .op-card-grid { display: block; margin: 1.4em 0; }
+.reading .op-card {
+  padding: 14px 0; border: 0; border-radius: 0; background: none;
+  border-top: 1px solid var(--rd-line);
+  transition: none;
+}
+.reading .op-card:hover { transform: none; }
+
+/* ---------- phones ---------- */
+@media (max-width: 720px) {
+  /* Brand and the booking button only: the dropdowns wrap badly on a phone. */
+  .reading .op-mast-nav .odd { display: none; }
+}
+
+@media (max-width: 640px) {
+  .reading .op-page { padding: 24px 0 56px; }
+  .reading .op-page-inner { font-size: 18px; }
+  .reading .op-page h1 { font-size: 30px; }
+  .reading .op-page .op-lede { font-size: 19px; }
+  .reading .op-page h2 { font-size: 24px; }
+  .reading .op-page h3 { font-size: 20px; }
+  .reading .op-article h1 { font-size: 24px; }
+
+  /* Wide tables scroll sideways inside the column, never the page. */
+  .reading .op-page-inner table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    font-size: 14.5px !important;
+  }
+  .reading .op-page-inner th,
+  .reading .op-page-inner td { min-width: 120px; }
+
+  .reading .op-page .op-cta-block > a { display: block; text-align: center; }
+}
+
+/* An FAQ already ends on a divider: do not draw a second one above the call to action. */
+.reading .op-faq + .op-cta-block { border-top: 0; padding-top: 0; }
