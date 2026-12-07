@@ -1482,5 +1482,13 @@
     "date": "2026-12-06",
     "category": "Founder Q&A",
     "hero": "/how-to-hire-an-ai-consultant-2026-12-06.jpg"
+  },
+  {
+    "slug": "what-does-a-forward-deployed-engineer-do-2026-12-07",
+    "title": "What Does a Forward Deployed Engineer Do? The 9 Jobs, in the Order You'll See Them",
+    "description": "What does a forward deployed engineer do? They sit inside your company, find the number that matters, join the systems that don't talk and ship working AI to production, then hand it over. The 9 jobs, from Palantir, OpenAI and Anthropic postings read this week. By Hayat Amin.",
+    "date": "2026-12-07",
+    "category": "Founder Q&A",
+    "hero": "/what-does-a-forward-deployed-engineer-do-2026-12-07.jpg"
   }
 ]
