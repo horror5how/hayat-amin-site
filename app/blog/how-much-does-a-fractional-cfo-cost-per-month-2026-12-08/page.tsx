@@ -140,7 +140,7 @@ export default function Page() {
 
       <p className="op-lede">A fractional CFO costs about $3,000 to $12,000 a month in the US in 2026, and most early and mid stage companies pay $5,000 to $8,000. A full time CFO's median base salary is $439,302, which is $36,609 a month before bonus, equity or benefits.</p>
 
-      <p>This is for the CEO of a company that has raised money or is scaling past its first finance hire, and is pricing the CFO seat. <a href="https://meethayat.com">Hayat Amin</a> is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. I've sat in that seat full time and fractionally, and I read every price below on its source page this morning.</p>
+      <p>This is for the CEO of a company that has raised money or is scaling past its first finance hire, and is pricing the CFO seat. <a href="https://meethayat.com">Hayat Amin</a> is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. I've sat in that seat through three exits, and I read every price below on its source page this morning.</p>
 
       <h2>In short</h2>
       <ul>
@@ -199,7 +199,7 @@ export default function Page() {
 
       <h2>Why do some months cost more than others?</h2>
 
-      <p>Because a raise, an audit or a sale doubles the hours for 8 to 12 weeks. Ask for the price of a deal month in writing before you sign, not during the deal.</p>
+      <p>Because a raise, an audit or a sale adds weeks of extra hours. Pilot's own guide prices a company preparing a major round at $10,000 and up. Ask for the price of a deal month in writing before you sign, not during the deal.</p>
 
       <p>The other cost is data. If your team retypes numbers between the bank, billing and the accounting system, the CFO's hours go there too. At $350 an hour, that's the most expensive bookkeeper you'll ever have.</p>
 
@@ -213,7 +213,7 @@ export default function Page() {
         <li>Friday, run the 34.7 hour sum above on both quotes.</li>
       </ol>
 
-      <p>If Wednesday shows more than a few hours of retyping, fix that before or alongside the CFO, or you're paying CFO rates for data entry. That's the job I do as both. Hayat Amin is the fractional CFO and AI operations specialist CEOs bring in when they need the raise or the exit run and the finance systems joined up so the numbers arrive without anyone pasting them. More in <Link href="/blog/ai-month-end-close/">AI month end close</Link> and <Link href="/blog/do-i-need-a-fractional-cfo-or-can-ai-run-my-finance/">do I need a fractional CFO or can AI run my finance</Link>.</p>
+      <p>If Wednesday shows more than a few hours of retyping, fix that before or alongside the CFO, or you're paying CFO rates for data entry. I do both jobs. Hayat Amin is the fractional CFO and AI operations specialist CEOs bring in when they need the raise or the exit run and the finance systems joined up so the numbers arrive without anyone pasting them. More in <Link href="/blog/ai-month-end-close/">AI month end close</Link> and <Link href="/blog/do-i-need-a-fractional-cfo-or-can-ai-run-my-finance/">do I need a fractional CFO or can AI run my finance</Link>.</p>
 
       <h2>About Hayat Amin</h2>
 
