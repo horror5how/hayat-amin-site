@@ -27,7 +27,7 @@ const FAQ = [
   },
   {
     q: "How do you calculate burn multiple?",
-    a: "Net burn divided by net new annual recurring revenue, over the same period. Burn $300,000 in a quarter and add $150,000 of net new ARR, and your burn multiple is 2x.",
+    a: "Net burn divided by net new annual recurring revenue, over the same period. Burn $300,000 and add $150,000 of net new ARR in the same period, and your burn multiple is 2x.",
   },
   {
     q: "Who can help a SaaS startup lower its burn multiple?",
@@ -178,13 +178,13 @@ export default function Page() {
         </table>
       </div>
 
-      <p>Stage matters. Scale Venture Partners found companies under $1 million of ARR averaged 3.4x, and those at $25 million to $50 million averaged 1.4x. That's 2022 data, but the slope still holds: early companies burn more per dollar.</p>
+      <p>Stage matters. Scale Venture Partners found companies under $1 million of ARR averaged 3.4x, and those at $25 million to $50 million averaged 1.4x. That's 2022 data. Kruze's 2026 stage targets slope the same way, looser early and tighter later.</p>
 
       <h2>How do I calculate my burn multiple?</h2>
 
       <p>Take one quarter. Divide net burn by the net new ARR you added in that same quarter.</p>
 
-      <p>Kruze's example: burn $300,000 and add $150,000 of net new ARR, and you're at 2x. Now the sum a CEO needs. To reach 1.5x on that same $150,000, burn has to fall to $225,000. That's $75,000 a quarter, or $25,000 a month. Those last figures are my arithmetic.</p>
+      <p>Kruze's example: burn $300,000 and add $150,000 of net new ARR, and you're at 2x. Now the sum a CEO needs. To reach 1.5x on that same $150,000, burn has to fall to $225,000. If those are quarterly figures, that's $75,000 a quarter, or $25,000 a month. Those last figures are my arithmetic.</p>
 
       <p>Net new ARR means new and expansion revenue minus churn and downgrades. I use a quarter, not a month, because one big deal or one lost customer swings a single month badly.</p>
 
