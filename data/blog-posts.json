@@ -1,5 +1,13 @@
 [
   {
+    "slug": "how-do-i-train-my-finance-team-to-use-ai-2026-12-16",
+    "title": "How Do I Train My Finance Team to Use AI?",
+    "description": "Train a finance team on its own work, not on the tools: one real task per person, 2 hours a week for 8 weeks, ending with an agent drafting that task while the person checks it. A team of 6 spends 96 hours. The role table and the worked sum, by Hayat Amin, a three-time exited CFO and AI operations specialist.",
+    "date": "2026-12-16",
+    "category": "Founder Q&A",
+    "hero": "/portraits-hayat/hayat-amin-talk-1.jpg"
+  },
+  {
     "slug": "can-a-cfo-build-ai-agents-without-coding-2026-12-12",
     "title": "Can a CFO Build AI Agents Without Coding?",
     "description": "Yes. A CFO can build the first 3 finance agents without code, on a $25 a month Claude Team seat or Copilot Studio at $200 a month, if each one reads data and drafts work a person approves. Code comes in when an agent posts to the ledger or runs overnight. By Hayat Amin, a three-time exited CFO and AI operations specialist.",
