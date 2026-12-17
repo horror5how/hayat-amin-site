@@ -80,7 +80,10 @@ export async function generateMetadata({ params }: { params: Params | Promise<Pa
     description: page.description,
     alternates: {
       canonical: url,
-      types: { "text/markdown": `${SITE}/md/answers/${page.slug}.md` },
+      // meethayat.com serves a Markdown copy of every page at <page>.md
+      // (meethayat-fde rewrite); /md/answers/{slug}.md only resolves on the
+      // hayat-amin-site origin, so the public alternate is the .md twin.
+      types: { "text/markdown": `${url}.md` },
     },
     openGraph: {
       type: "article",
