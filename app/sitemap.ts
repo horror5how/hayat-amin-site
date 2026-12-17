@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import postsData from "../data/blog-posts.json";
+import answersData from "../data/journalist-answers.json";
 
 const SITE = "https://meethayat.com";
 
@@ -273,9 +274,19 @@ const BLOG_ROUTES = (postsData as PostRecord[])
     images: HERO_MAP[p.slug] ? [HERO_MAP[p.slug]] : undefined,
   }));
 
+// Question pages: one per journalist question Hayat answered, built from
+// data/journalist-answers.json (same source as app/answers/[slug]).
+type AnswerRecord = { slug: string; modified: string };
+const ANSWER_ROUTES = (answersData as AnswerRecord[]).map((a) => ({
+  path: `/answers/${a.slug}`,
+  priority: 0.8,
+  changeFrequency: "monthly" as const,
+  images: undefined as string[] | undefined,
+}));
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
-  return [...ROUTES, ...BLOG_ROUTES].map((r) => ({
+  return [...ROUTES, ...BLOG_ROUTES, ...ANSWER_ROUTES].map((r) => ({
     url: `${SITE}${r.path}`,
     lastModified: now,
     changeFrequency: r.changeFrequency,

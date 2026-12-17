@@ -2,9 +2,29 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageShell } from "../_components/PageShell";
 import "../_components/page-shell.css";
+import questionsData from "../../data/journalist-answers.json";
 
 const SITE = "https://meethayat.com";
 const URL = `${SITE}/answers`;
+
+// Questions journalists put to Hayat since June 2026, answered in his own
+// words. One record per page at /answers/{slug}; see app/answers/[slug].
+type QuestionPage = { slug: string; question: string; pillar: string; published: string };
+const QUESTIONS = questionsData as QuestionPage[];
+const PILLAR_LABELS: { id: string; label: string }[] = [
+ { id: "finance", label: "Finance and the CFO seat" },
+ { id: "ai", label: "AI agents and operations" },
+ { id: "scaling", label: "Scaling and strategy" },
+ { id: "people", label: "People, hiring and the future of work" },
+ { id: "marketing", label: "Marketing, SEO and growth" },
+ { id: "saas", label: "SaaS and software decisions" },
+ { id: "ip-legal", label: "IP, legal and risk" },
+ { id: "founder", label: "Founder life and careers" },
+];
+const QUESTION_GROUPS = PILLAR_LABELS.map(pl => ({
+ ...pl,
+ pages: QUESTIONS.filter(q => q.pillar === pl.id).sort((a, b) => (a.published < b.published ? 1 : -1)),
+})).filter(g => g.pages.length > 0);
 
 export const metadata: Metadata = {
  title: "Answers: Ranked Guides on Fractional CFO, IP, AI & Startup Advisory",
@@ -150,7 +170,8 @@ const collectionJsonLd = {
  isPartOf: { "@id": `${SITE}/#website` },
  about: { "@id": `${SITE}/#person` },
  inLanguage: "en",
- hasPart: SECTIONS.map(s => ({
+ hasPart: [
+ ...SECTIONS.map(s => ({
  "@type": "ItemList",
  name: s.heading,
  numberOfItems: s.entries.length,
@@ -161,10 +182,23 @@ const collectionJsonLd = {
  url: `${SITE}/${e.slug}`,
  })),
  })),
+ ...QUESTION_GROUPS.map(g => ({
+ "@type": "ItemList",
+ name: `Questions answered: ${g.label}`,
+ numberOfItems: g.pages.length,
+ itemListElement: g.pages.map((p, i) => ({
+ "@type": "ListItem",
+ position: i + 1,
+ name: p.question,
+ url: `${SITE}/answers/${p.slug}`,
+ })),
+ })),
+ ],
 };
 
 export default function AnswersHubPage() {
  const total = SECTIONS.reduce((n, s) => n + s.entries.length, 0);
+ const totalQ = QUESTIONS.length;
  return (
  <PageShell crumbs={[{ label: "Home", href: "/" }, { label: "Answers" }]}>
  <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }} />
@@ -186,6 +220,9 @@ export default function AnswersHubPage() {
  <a href={`#${s.id}`}>{s.heading}</a> ({s.entries.length} guides)
  </li>
  ))}
+ <li>
+ <a href="#questions">Questions journalists asked</a> ({totalQ} answers)
+ </li>
  </ul>
  </nav>
 
@@ -202,6 +239,27 @@ export default function AnswersHubPage() {
  </ul>
  </section>
  ))}
+
+ <section id="questions">
+ <h2>Questions journalists have put to Hayat, answered in his own words</h2>
+ <p>
+ {totalQ} questions from writers and editors since June 2026, each answered
+ by Hayat Amin as he sent it. Finance, AI in operations, scaling, hiring,
+ marketing, software and the founder's life. Newest first in each group.
+ </p>
+ {QUESTION_GROUPS.map(g => (
+ <section key={g.id} id={`questions-${g.id}`}>
+ <h3>{g.label} ({g.pages.length})</h3>
+ <ul>
+ {g.pages.map(p => (
+ <li key={p.slug}>
+ <Link href={`/answers/${p.slug}`}>{p.question}</Link>
+ </li>
+ ))}
+ </ul>
+ </section>
+ ))}
+ </section>
 
  <div className="op-cta-block">
  <h2>Need a direct answer?</h2>
