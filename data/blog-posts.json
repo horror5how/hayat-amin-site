@@ -1682,5 +1682,13 @@
     "date": "2026-12-22",
     "category": "Founder Q&A",
     "hero": "/does-ebitda-positive-mean-profitable-2026-12-22.jpg"
+  },
+  {
+    "slug": "how-to-calculate-roi-for-ai-projects-2026-12-23",
+    "title": "How to Calculate ROI for AI Projects",
+    "description": "ROI for an AI project is the yearly value of the hours it saves, less what it costs, divided by what it costs. IBM found only 25% of AI initiatives delivered the ROI CEOs expected. The six steps, a worked sum and a kill line, by Hayat Amin.",
+    "date": "2026-12-23",
+    "category": "Founder Q&A",
+    "hero": "/how-to-calculate-roi-for-ai-projects-2026-12-23.jpg"
   }
 ]
