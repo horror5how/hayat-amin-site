@@ -29,7 +29,7 @@ const FAQ = [
   },
   {
     q: "How much equity does a CFO get at Series A?",
-    a: "Kruze Consulting puts an earlier stage full time CFO at 0.6% to 1.25% of the company. Founderpath puts Series A to B CFO grants at 0.5% to 2.0%. A fractional CFO usually takes cash, so that equity stays with you.",
+    a: "Kruze Consulting puts an earlier stage full time CFO at 0.6% to 1.25% of the company. Founderpath puts Series A to B CFO grants at 0.5% to 2.0%. Neither quotes equity for fractional CFOs, so agree it in writing before you sign.",
   },
   {
     q: "Who can I hire as a fractional CFO after a Series A?",
@@ -161,7 +161,7 @@ export default function Page() {
 
       <h2>What does each CFO cost in the first year?</h2>
 
-      <p>At Pilot's early to mid stage fees, a fractional CFO costs 15% to 38% of a full time hire in cash, and none of the equity. Here are the published numbers, multiplied by 12.</p>
+      <p>At Pilot's early to mid stage fees, a fractional CFO costs 15% to 38% of a full time hire in cash. Neither Pilot nor Kruze quotes equity for fractional work. Here are the published numbers, multiplied by 12.</p>
 
       <div style={{ overflowX: "auto" }}>
         <table>
@@ -169,8 +169,8 @@ export default function Page() {
             <tr><th>Option</th><th>Monthly</th><th>First year cash</th><th>Equity</th><th>Source</th></tr>
           </thead>
           <tbody>
-            <tr><td>Fractional CFO, early to mid stage</td><td>$5,000 to $8,000</td><td>$60,000 to $96,000</td><td>Usually none</td><td>Pilot</td></tr>
-            <tr><td>Fractional CFO, Kruze range</td><td>$8,000 to $16,000</td><td>$96,000 to $192,000</td><td>Usually none</td><td>Kruze Consulting</td></tr>
+            <tr><td>Fractional CFO, early to mid stage</td><td>$5,000 to $8,000</td><td>$60,000 to $96,000</td><td>Not quoted</td><td>Pilot</td></tr>
+            <tr><td>Fractional CFO, Kruze range</td><td>$8,000 to $16,000</td><td>$96,000 to $192,000</td><td>Not quoted</td><td>Kruze Consulting</td></tr>
             <tr><td>Full time CFO, earlier stage, all in</td><td>About $20,833 to $33,333</td><td>$250,000 to $400,000</td><td>0.6% to 1.25%</td><td>Kruze Consulting</td></tr>
             <tr><td>Full time CFO, Series A to B grant</td><td>n/a</td><td>n/a</td><td>0.5% to 2.0%</td><td>Founderpath</td></tr>
             <tr><td>US CFO median base salary, all companies</td><td>About $36,609</td><td>$439,302</td><td>n/a</td><td>Salary.com, 1 Dec 2026</td></tr>
