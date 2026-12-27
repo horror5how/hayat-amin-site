@@ -1730,5 +1730,13 @@
     "date": "2026-12-26",
     "category": "Founder Q&A",
     "hero": "/portraits-hayat/hayat-amin-pick-coffeeshop-candid-v2.jpg"
+  },
+  {
+    "slug": "ai-bank-reconciliation-2026-12-27",
+    "title": "AI Bank Reconciliation: What It Does, What It Saves and Where to Start",
+    "description": "AI bank reconciliation matches your bank feed to the ledger and leaves the odd lines for a person. Ledge puts cash reconciliation at 20 to 50 hours a month, and Intuit says AI runs it nearly three times faster. The cost table and the first five steps, by Hayat Amin.",
+    "date": "2026-12-27",
+    "category": "Founder Q&A",
+    "hero": "/ai-bank-reconciliation-2026-12-27.jpg"
   }
 ]
