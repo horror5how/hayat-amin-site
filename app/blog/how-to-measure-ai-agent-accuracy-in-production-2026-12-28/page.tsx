@@ -160,7 +160,7 @@ export default function Page() {
 
       <h2>How many cases do I need to check?</h2>
 
-      <p>Check 100 a week for each job the agent does. A small sample gives you a score that looks precise and isn't. This table shows how wide the real range is each time.</p>
+      <p>Check 100 a week for each job the agent does. A small sample gives you a score that looks precise and isn't. The table shows the real range.</p>
 
       <div style={{ overflowX: "auto" }}>
         <table>
@@ -188,7 +188,7 @@ export default function Page() {
 
       <h2>What does the override rate tell me?</h2>
 
-      <p>It tells you how often your staff change or undo what the agent did. Divide the cases a person changed by the cases a person reviewed. I couldn't find a published benchmark worth quoting, so track your own trend.</p>
+      <p>It tells you how often your staff change or undo what the agent did. Divide the cases a person changed by the cases a person reviewed. I couldn't find a published benchmark worth quoting, so track your own.</p>
 
       <p>A low rate can be bad news. CMSWire's August 2026 piece on agent metrics warns that it can mean staff are approving without looking. Your weekly sample catches that, because someone grades the case properly. If overrides are 2% and the sample finds 8% wrong, people may have stopped checking.</p>
 
@@ -198,7 +198,7 @@ export default function Page() {
 
       <ol>
         <li>Pick one agent and one job. Write down what a right answer is, on one page.</li>
-        <li>Check that every override is logged with who changed it and why. Open the log yourself.</li>
+        <li>Check that every override is logged with who changed it and why.</li>
         <li>Pull 100 random finished cases from last week. Have someone who knows the job grade them, without seeing the agent's confidence score.</li>
         <li>Grade 100 cases your staff did by hand the same way. That's the number the agent has to match.</li>
         <li>Name one owner and set a stop line. If accuracy falls below the staff figure two weeks running, a person approves every case until it's fixed.</li>
