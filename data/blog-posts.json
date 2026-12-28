@@ -1746,5 +1746,13 @@
     "date": "2026-12-28",
     "category": "Founder Q&A",
     "hero": "/how-to-measure-ai-agent-accuracy-in-production-2026-12-28.jpg"
+  },
+  {
+    "slug": "how-to-improve-cash-flow-forecast-accuracy-with-ai-2026-12-28",
+    "title": "How to Improve Cash Flow Forecast Accuracy With AI",
+    "description": "Forecast each customer's real payment date, score receipts and payments separately every week, and let an AI agent do the scoring. EY found 65% of treasurers lack a highly accurate 13 week forecast. The worked error sum, the five fixes and the targets to use, by Hayat Amin.",
+    "date": "2026-12-28",
+    "category": "Founder Q&A",
+    "hero": "/portraits-hayat/hayat-amin-alt-street-sidewalk.jpg"
   }
 ]
