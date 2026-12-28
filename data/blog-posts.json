@@ -1738,5 +1738,13 @@
     "date": "2026-12-27",
     "category": "Founder Q&A",
     "hero": "/ai-bank-reconciliation-2026-12-27.jpg"
+  },
+  {
+    "slug": "how-to-measure-ai-agent-accuracy-in-production-2026-12-28",
+    "title": "How to Measure AI Agent Accuracy in Production",
+    "description": "Have a person grade a random sample of the agent's finished cases every week. 95 right out of 100 means true accuracy sits between about 89% and 98%. The sample size table, the override rate and the first five steps, by Hayat Amin.",
+    "date": "2026-12-28",
+    "category": "Founder Q&A",
+    "hero": "/how-to-measure-ai-agent-accuracy-in-production-2026-12-28.jpg"
   }
 ]
