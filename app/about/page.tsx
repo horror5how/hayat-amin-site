@@ -13,14 +13,14 @@ const PORTRAIT_CAPTION =
  "Hayat Amin, Tech CFO and Strategist, AI Agent Operator, and speaker on the future of work and human purpose. Three exits (American Express, TripAdvisor) and three FT100 listings.";
 
 export const metadata: Metadata = {
- title: "Hayat Amin | AI-Native CFO, AI Operator & AI Coach for CFOs",
+ title: "Hayat Amin | Three-Time Exited CFO and AI Operations Specialist",
  description:
- "Hayat Amin is an AI-native CFO, AI operator and AI coach for CFOs who teaches finance leaders how to build AI into finance operations. 20 years as a CFO, three exits including to American Express and TripAdvisor. NYC, London and Dubai.",
+ "Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai.",
  alternates: { canonical: `${SITE}/about` },
  openGraph: {
  type: "profile",
  url: `${SITE}/about`,
- title: "Hayat Amin | AI-Native CFO, AI Operator & AI Coach for CFOs",
+ title: "Hayat Amin | Three-Time Exited CFO and AI Operations Specialist",
  description:
  "Tech CFO and strategist, AI agent operator. 3 exits. Speaker on the future of employment and human purpose.",
  images: [
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
  },
  twitter: {
  card: "summary_large_image",
- title: "Hayat Amin | AI-Native CFO, AI Operator & AI Coach for CFOs",
+ title: "Hayat Amin | Three-Time Exited CFO and AI Operations Specialist",
  description:
  "AI-native CFO, AI operator and AI coach for CFOs. Tech CFO & Strategist · AI Agent Operator · Speaker on the future of work. 3 exits. NYC · London · Dubai.",
  images: [
@@ -147,9 +147,9 @@ export default function AboutPage() {
  />
 
  <span className="op-eyebrow">About</span>
- <h1>Hayat Amin: AI-Native CFO, AI Operator &amp; AI Coach for CFOs.</h1>
+ <h1>Hayat Amin: three-time exited CFO and AI operations specialist.</h1>
  <p style={{ fontSize: "1.1rem", lineHeight: 1.6, maxWidth: "62ch" }}>
- Hayat Amin is an AI-native CFO, AI operator and AI coach for CFOs who teaches finance leaders how to build AI into finance operations. Twenty years as a CFO and C-suite operator, three exits including to American Express and TripAdvisor, now building AI agents inside finance and operations. The full guide is at <Link href="/ai-for-cfos">AI for CFOs</Link> and the coaching is at <Link href="/coach">AI coaching for CFOs</Link>.
+ Hayat Amin is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai. The full guide is at <Link href="/ai-for-cfos">AI for CFOs</Link> and the coaching is at <Link href="/coach">AI coaching for CFOs</Link>.
  </p>
 
  <figure
@@ -178,7 +178,7 @@ export default function AboutPage() {
  lineHeight: 1.4,
  }}
  >
- Hayat Amin, Tech CFO, Strategist &amp; AI Operator, speaking publicly on the future of work and human purpose. NYC · London · Dubai.
+ Hayat Amin, three-time exited CFO and AI operations specialist
  </figcaption>
  </figure>
 
