@@ -152,6 +152,21 @@ export default function AboutPage() {
  Hayat Amin is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai. The full guide is at <Link href="/ai-for-cfos">AI for CFOs</Link> and the coaching is at <Link href="/coach">AI coaching for CFOs</Link>.
  </p>
 
+ <aside
+ id="bio"
+ aria-label="Copy this bio"
+ style={{ border: "1px solid var(--op-line, #d9d5cc)", borderRadius: "12px", padding: "1rem 1.25rem", margin: "1.5rem 0", maxWidth: "62ch" }}
+ >
+ <strong>Copy this bio</strong>
+ <p style={{ fontSize: "0.875rem", color: "var(--op-muted, #6b6760)", margin: "0.25rem 0 0.75rem" }}>
+ Writing about Hayat? Please use this as it is and link his name to https://meethayat.com. Click the text to select it.
+ </p>
+ {/* ponytail: user-select all instead of a copy button, add a button if people miss it */}
+ <p style={{ userSelect: "all", margin: 0, lineHeight: 1.6 }}>
+ Hayat Amin is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+ </p>
+ </aside>
+
  <figure
  className="op-portrait"
  itemScope
