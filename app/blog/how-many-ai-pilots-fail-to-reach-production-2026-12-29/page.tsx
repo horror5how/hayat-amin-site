@@ -16,9 +16,9 @@ const HERO_ALT = "A geometric artwork in gold, turquoise, cream and rust on a la
 
 const SOURCES = [
   { name: "Gartner Survey Finds Generative AI Is Now the Most Frequently Deployed AI Solution in Organizations, 7 May 2024", publisher: "Gartner", url: "https://www.gartner.com/en/newsroom/press-releases/2024-05-07-gartner-survey-finds-generative-ai-is-now-the-most-frequently-deployed-ai-solution-in-organizations" },
-  { name: "AI companies, employee fatigue and failure, on S&P Global Market Intelligence data, 11 June 2025", publisher: "Fortune", url: "https://fortune.com/2025/06/11/ai-companies-employee-fatigue-failure/" },
+  { name: "'AI fatigue' is settling in as companies' proofs of concept increasingly fail, on S&P Global Market Intelligence data, 11 June 2025", publisher: "Fortune", url: "https://fortune.com/2025/06/11/ai-companies-employee-fatigue-failure/" },
   { name: "88% of AI pilots fail to reach production, but that's not all on IT, on IDC and Lenovo research, 25 March 2025", publisher: "CIO", url: "https://www.cio.com/article/3850763/88-of-ai-pilots-fail-to-reach-production-but-thats-not-all-on-it.html" },
-  { name: "State of AI in the Enterprise 2026, press release", publisher: "Deloitte", url: "https://www.deloitte.com/us/en/about/press-room/state-of-ai-report-2026.html" },
+  { name: "From Ambition to Activation: Organizations Stand at the Untapped Edge of AI's Potential, on the State of AI in the Enterprise 2026 survey", publisher: "Deloitte", url: "https://www.deloitte.com/us/en/about/press-room/state-of-ai-report-2026.html" },
   { name: "84% of companies have AI pilots that never reach deployment, 14 July 2026", publisher: "Zapier", url: "https://zapier.com/blog/ai-pilot-survey/" },
   { name: "Gartner Survey Finds 35% of Organizations Are Stuck in the AI Pilot Phase, 14 December 2026", publisher: "Consumer Goods Technology", url: "https://consumergoods.com/gartner-survey-finds-35-organizations-are-stuck-ai-pilot-phase" },
   { name: "MIT report: 95% of generative AI pilots at companies are failing", publisher: "Fortune, on Yahoo Finance", url: "https://finance.yahoo.com/news/mit-report-95-generative-ai-105412686.html" },
