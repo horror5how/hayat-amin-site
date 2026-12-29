@@ -1,0 +1,420 @@
+[
+ {
+  "label": "2026-12",
+  "month": "December 2026",
+  "read_on": "2026-12-29",
+  "employers_asked": 29,
+  "employers_read": 28,
+  "missing": [
+   "Cursor"
+  ],
+  "totals": {
+   "live": 5763,
+   "forward_deployed": 258,
+   "product_manager": 132,
+   "fdpm": 12
+  },
+  "fdpm_employers": 5,
+  "fdpm_by_employer": {
+   "Glean": 6,
+   "Cresta": 2,
+   "Scale AI": 2,
+   "Ode with Anthropic": 1,
+   "Databricks": 1
+  },
+  "palantir": {
+   "live": 315,
+   "forward_deployed": 68,
+   "product_manager": 0,
+   "deployment_strategist": 26
+  },
+  "pay_range": "$170,000 to $345,000",
+  "fdpm_rows": [
+   {
+    "employer": "Ode with Anthropic",
+    "title": "Forward Deployed Product Manager (SF/NY)",
+    "location": "San Francisco Office",
+    "pay": "$200K – $275K • Offers Equity",
+    "url": "https://jobs.ashbyhq.com/odewithanthropic/0bdc333d-4ea9-4c6c-9fb4-70647021bac1"
+   },
+   {
+    "employer": "Cresta",
+    "title": "Forward Deployed Product Manager, AI Agent",
+    "location": "United States (Remote)",
+    "pay": "$170,000 to $280,000",
+    "url": "https://job-boards.greenhouse.io/cresta/jobs/4738837008"
+   },
+   {
+    "employer": "Cresta",
+    "title": "Strategic Team Lead, Forward-Deployed Product Management",
+    "location": "United States (Remote)",
+    "pay": "",
+    "url": "https://job-boards.greenhouse.io/cresta/jobs/5512468008"
+   },
+   {
+    "employer": "Scale AI",
+    "title": "Forward Deployed Product Manager, Enterprise",
+    "location": "London, UK",
+    "pay": "",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4644742005"
+   },
+   {
+    "employer": "Scale AI",
+    "title": "Forward Deployed Product Manager, Public Sector",
+    "location": "New York, NY; Washington, DC",
+    "pay": "$200,000 to $345,000",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4713648005"
+   },
+   {
+    "employer": "Glean",
+    "title": "Forward Deployed Product Manager",
+    "location": "Remote - US",
+    "pay": "$170,000 to $280,000",
+    "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4651950005"
+   },
+   {
+    "employer": "Glean",
+    "title": "Forward Deployed Product Manager, Consumer & Retail",
+    "location": "Remote - US",
+    "pay": "$170,000 to $280,000",
+    "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4760899005"
+   },
+   {
+    "employer": "Glean",
+    "title": "Forward Deployed Product Manager, Financial Services",
+    "location": "Remote - US",
+    "pay": "$170,000 to $280,000",
+    "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4760897005"
+   },
+   {
+    "employer": "Glean",
+    "title": "Forward Deployed Product Manager, Healthcare",
+    "location": "Remote - US",
+    "pay": "$170,000 to $280,000",
+    "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4659407005"
+   },
+   {
+    "employer": "Glean",
+    "title": "Forward Deployed Product Manager, Life Sciences",
+    "location": "Remote - US",
+    "pay": "$170,000 to $280,000",
+    "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4760878005"
+   },
+   {
+    "employer": "Glean",
+    "title": "Forward Deployed Product Manager, Manufacturing",
+    "location": "Remote - US",
+    "pay": "$170,000 to $280,000",
+    "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4761010005"
+   },
+   {
+    "employer": "Databricks",
+    "title": "Forward Deployed Product Manager",
+    "location": "United States",
+    "pay": "",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8913000002"
+   }
+  ],
+  "employers": [
+   {
+    "name": "Palantir",
+    "live": 315,
+    "forward_deployed": 68,
+    "product_manager": 0,
+    "fdpm": 0
+   },
+   {
+    "name": "OpenAI",
+    "live": 874,
+    "forward_deployed": 41,
+    "product_manager": 11,
+    "fdpm": 0
+   },
+   {
+    "name": "Anthropic",
+    "live": 737,
+    "forward_deployed": 11,
+    "product_manager": 9,
+    "fdpm": 0
+   },
+   {
+    "name": "Ode with Anthropic",
+    "live": 18,
+    "forward_deployed": 1,
+    "product_manager": 1,
+    "fdpm": 1
+   },
+   {
+    "name": "Cresta",
+    "live": 57,
+    "forward_deployed": 9,
+    "product_manager": 2,
+    "fdpm": 2
+   },
+   {
+    "name": "Scale AI",
+    "live": 151,
+    "forward_deployed": 9,
+    "product_manager": 6,
+    "fdpm": 2
+   },
+   {
+    "name": "Glean",
+    "live": 112,
+    "forward_deployed": 9,
+    "product_manager": 13,
+    "fdpm": 6
+   },
+   {
+    "name": "Sierra",
+    "live": 195,
+    "forward_deployed": 0,
+    "product_manager": 6,
+    "fdpm": 0
+   },
+   {
+    "name": "Harvey",
+    "live": 324,
+    "forward_deployed": 3,
+    "product_manager": 5,
+    "fdpm": 0
+   },
+   {
+    "name": "Decagon",
+    "live": 86,
+    "forward_deployed": 0,
+    "product_manager": 6,
+    "fdpm": 0
+   },
+   {
+    "name": "Databricks",
+    "live": 695,
+    "forward_deployed": 52,
+    "product_manager": 31,
+    "fdpm": 1
+   },
+   {
+    "name": "Datadog",
+    "live": 375,
+    "forward_deployed": 3,
+    "product_manager": 10,
+    "fdpm": 0
+   },
+   {
+    "name": "Ramp",
+    "live": 178,
+    "forward_deployed": 2,
+    "product_manager": 0,
+    "fdpm": 0
+   },
+   {
+    "name": "Cohere",
+    "live": 141,
+    "forward_deployed": 11,
+    "product_manager": 2,
+    "fdpm": 0
+   },
+   {
+    "name": "Abridge",
+    "live": 36,
+    "forward_deployed": 0,
+    "product_manager": 0,
+    "fdpm": 0
+   },
+   {
+    "name": "Baseten",
+    "live": 118,
+    "forward_deployed": 5,
+    "product_manager": 3,
+    "fdpm": 0
+   },
+   {
+    "name": "ElevenLabs",
+    "live": 65,
+    "forward_deployed": 4,
+    "product_manager": 0,
+    "fdpm": 0
+   },
+   {
+    "name": "Sardine",
+    "live": 34,
+    "forward_deployed": 2,
+    "product_manager": 1,
+    "fdpm": 0
+   },
+   {
+    "name": "Notion",
+    "live": 174,
+    "forward_deployed": 10,
+    "product_manager": 1,
+    "fdpm": 0
+   },
+   {
+    "name": "Cursor",
+    "live": null,
+    "forward_deployed": null,
+    "product_manager": null,
+    "fdpm": null
+   },
+   {
+    "name": "Zip",
+    "live": 109,
+    "forward_deployed": 3,
+    "product_manager": 8,
+    "fdpm": 0
+   },
+   {
+    "name": "Vannevar Labs",
+    "live": 33,
+    "forward_deployed": 2,
+    "product_manager": 3,
+    "fdpm": 0
+   },
+   {
+    "name": "Writer",
+    "live": 46,
+    "forward_deployed": 0,
+    "product_manager": 0,
+    "fdpm": 0
+   },
+   {
+    "name": "Perplexity",
+    "live": 153,
+    "forward_deployed": 0,
+    "product_manager": 6,
+    "fdpm": 0
+   },
+   {
+    "name": "Cognition",
+    "live": 188,
+    "forward_deployed": 13,
+    "product_manager": 0,
+    "fdpm": 0
+   },
+   {
+    "name": "Fireworks AI",
+    "live": 100,
+    "forward_deployed": 0,
+    "product_manager": 3,
+    "fdpm": 0
+   },
+   {
+    "name": "LangChain",
+    "live": 100,
+    "forward_deployed": 0,
+    "product_manager": 1,
+    "fdpm": 0
+   },
+   {
+    "name": "Samsara",
+    "live": 317,
+    "forward_deployed": 0,
+    "product_manager": 4,
+    "fdpm": 0
+   },
+   {
+    "name": "Dataiku",
+    "live": 32,
+    "forward_deployed": 0,
+    "product_manager": 0,
+    "fdpm": 0
+   }
+  ],
+  "source": "https://github.com/horror5how/hayat-cloud-ops/blob/main/fde/state/fd-count-2026-12.json"
+ },
+ {
+  "label": "2026-09",
+  "month": "September 2026",
+  "read_on": "2026-09-20",
+  "employers_asked": 29,
+  "employers_read": 29,
+  "missing": [],
+  "totals": {
+   "live": 6034,
+   "forward_deployed": 299,
+   "product_manager": 186,
+   "fdpm": 9
+  },
+  "fdpm_employers": 4,
+  "fdpm_by_employer": {
+   "Scale AI": 4,
+   "Cresta": 3,
+   "Ode with Anthropic": 1,
+   "Abridge": 1
+  },
+  "palantir": {
+   "live": 313,
+   "forward_deployed": null,
+   "product_manager": 0,
+   "deployment_strategist": 35
+  },
+  "pay_range": "$130,000 to $345,000",
+  "fdpm_rows": [
+   {
+    "employer": "Scale AI",
+    "title": "Forward Deployed Product Manager, Public Sector",
+    "location": "New York and Washington DC",
+    "pay": "",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4713648005"
+   },
+   {
+    "employer": "Scale AI",
+    "title": "Forward Deployed Product Manager, Enterprise",
+    "location": "New York",
+    "pay": "",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4673051005"
+   },
+   {
+    "employer": "Scale AI",
+    "title": "Forward Deployed Product Manager, Enterprise",
+    "location": "London",
+    "pay": "",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4644742005"
+   },
+   {
+    "employer": "Scale AI",
+    "title": "Head of Product Management, Forward Deployed and Strategy",
+    "location": "London",
+    "pay": "",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4702890005"
+   },
+   {
+    "employer": "Abridge",
+    "title": "Forward Deployed Product Manager",
+    "location": "San Francisco",
+    "pay": "",
+    "url": "https://jobs.ashbyhq.com/abridge/aef83f6a-0bc8-4d6a-b310-24415918ee3c"
+   },
+   {
+    "employer": "Ode with Anthropic",
+    "title": "Forward Deployed Product Manager",
+    "location": "San Francisco and New York",
+    "pay": "",
+    "url": "https://jobs.ashbyhq.com/odewithanthropic/d93607e0-3e38-4a6f-a05e-f293d3f3bdf4"
+   },
+   {
+    "employer": "Cresta",
+    "title": "Forward Deployed Product Manager, AI Agent",
+    "location": "United States remote",
+    "pay": "",
+    "url": "https://job-boards.greenhouse.io/cresta/jobs/4738837008"
+   },
+   {
+    "employer": "Cresta",
+    "title": "Forward Deployed Product Manager, AI Agent",
+    "location": "EMEA",
+    "pay": "",
+    "url": "https://job-boards.greenhouse.io/cresta/jobs/5068157008"
+   },
+   {
+    "employer": "Cresta",
+    "title": "Associate Forward Deployed Product Manager",
+    "location": "United States remote",
+    "pay": "",
+    "url": "https://job-boards.greenhouse.io/cresta/jobs/4992510008"
+   }
+  ],
+  "employers": [],
+  "source": "https://meethayat.com/blog/what-is-a-forward-deployed-product-manager-2026-09-20"
+ }
+]

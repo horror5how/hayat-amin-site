@@ -160,6 +160,7 @@ const ROUTES: {
   { path: "/will-ai-take-my-job", priority: 0.88, changeFrequency: "weekly", images: [`${SITE}/hayat-hero.png`] },
   { path: "/how-to-find-purpose-in-the-age-of-ai", priority: 0.88, changeFrequency: "weekly", images: [`${SITE}/hayat-hero.png`] },
   { path: "/answers", priority: 0.92, changeFrequency: "weekly" },
+  { path: "/forward-deployed-jobs", priority: 0.9, changeFrequency: "monthly" },
   { path: "/work", priority: 0.9, changeFrequency: "monthly", images: [`${SITE}/hayat-hero.png`] },
   { path: "/faq", priority: 0.9, changeFrequency: "monthly" },
   { path: "/contact", priority: 0.85, changeFrequency: "yearly" },

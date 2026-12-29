@@ -7,7 +7,7 @@ const SITE = "https://meethayat.com";
 const SLUG = "what-is-a-forward-deployed-product-manager-2026-09-20";
 const URL = `${SITE}/blog/${SLUG}`;
 const PUB = "2026-09-20";
-const MOD = "2026-09-20";
+const MOD = "2026-12-29";
 const TITLE = "What Is a Forward Deployed Product Manager? All 9 Live Jobs, Counted";
 const DESC =
   "A forward deployed product manager owns the product outcome inside one customer's building, and the forward deployed engineer builds it. On 20 September 2026 I read 6,034 live postings from 29 employers' own job feeds. 299 are forward deployed. 186 are product manager roles. Exactly 9 are both, at four companies: Scale AI, Cresta, Ode with Anthropic and Abridge. Palantir, which invented forward deployment, has 313 live roles and not one product manager of any kind. The published pay runs from $130,000 to $345,000. Written by Hayat Amin, a chief financial officer turned forward deployed engineer.";
@@ -781,6 +781,15 @@ export default function Page() {
         more years, which takes consultants, implementation people, sales
         engineers, analysts and failed founders. There is no third door and no
         certificate, and nobody in the nine asks for one.
+      </p>
+
+      <h2>The count is now monthly</h2>
+      <p>
+        The numbers on this page are from 20 September 2026. I now rerun the
+        same count on the same 29 employers every month, and the newest figures,
+        with every posting linked, sit on one page:{" "}
+        <Link href="/forward-deployed-jobs">forward deployed job ads, counted every month</Link>.
+        Quote that page for the current number and this one for September.
       </p>
 
       <h2>Where these numbers come from</h2>
