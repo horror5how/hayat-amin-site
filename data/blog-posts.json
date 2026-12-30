@@ -1778,5 +1778,13 @@
     "date": "2026-12-30",
     "category": "Founder Q&A",
     "hero": "/forward-deployed-engineer-demand-2026-12-30.jpg"
+  },
+  {
+    "slug": "should-i-let-openai-agents-into-my-oracle-finance-system-2026-12-30",
+    "title": "Should I Let OpenAI Agents Into My Oracle Finance System?",
+    "description": "Yes, with read only access first and one job at a time. Cognizant now sells OpenAI agents for Oracle finance, but has published no price or customer results. The three routes in, a worked savings sum and the checks to run before an agent can post, by Hayat Amin, a three-time exited CFO and AI operations specialist.",
+    "date": "2026-12-30",
+    "category": "Founder Q&A",
+    "hero": "/portraits-hayat/hayat-amin-alt-coffeeshop-v2.jpg"
   }
 ]
