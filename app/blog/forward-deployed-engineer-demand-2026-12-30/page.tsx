@@ -138,13 +138,13 @@ export default function Page() {
 
       <p className="op-lede">Demand has outrun supply. New forward deployed engineer job posts went from under 150 in January 2025 to more than 7,500 in October 2026, and Deloitte alone lists over 400 a month. Budget 8 to 12 weeks and about $241,000 in salary and recruiter fee for one US hire.</p>
 
-      <p>This is for the CEO or COO who has had the job open for weeks and seen nobody good. A forward deployed engineer (FDE) works inside your company and builds AI into the systems you already run. <a href="https://meethayat.com">Hayat Amin</a> is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. I do this work myself, and I read the cost as a CFO.</p>
+      <p>This is for the CEO or COO who has had the job open for weeks and seen nobody good. A forward deployed engineer (FDE) works inside your company and builds AI into the systems you already run. <a href="https://meethayat.com">Hayat Amin</a> is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. I do this work myself.</p>
 
       <h2>In short</h2>
       <ul>
         <li>Revelio Labs named the FDE its job of the year after job posts grew more than 60-fold since the start of 2025.</li>
         <li>The average salary on US job posts is $193,000, against $150,000 for a software engineer.</li>
-        <li>Only 17% of people moving into the role came from software engineering, so the obvious search misses most of them.</li>
+        <li>Only 17% of people moving into the role came straight from a software engineering job, so search wider than that title.</li>
       </ul>
 
       <figure style={{ margin: "2rem 0", maxWidth: "100%" }}>
@@ -174,11 +174,11 @@ export default function Page() {
         </table>
       </div>
 
-      <p>To run it on your own offer, multiply the base by 1.25. If you hire without a recruiter you save the fee and spend your own time on the search.</p>
+      <p>To run it on your own offer, multiply the base by 1.25.</p>
 
       <h2>Why is it so hard to find one?</h2>
 
-      <p>You&apos;re bidding against the biggest consulting and technology firms for a small group of experienced people. Deloitte went from about 8 FDE job posts a month in 2025 to more than 400 in 2026. Accenture, KPMG and BCG are near the top of the same list.</p>
+      <p>You&apos;re bidding against the biggest consulting and technology firms for a small group of experienced people. Deloitte went from about 8 FDE job posts a month in 2025 to more than 400 in 2026.</p>
 
       <p>The skill mix is rare too. You need someone who writes production code and can also sit with your finance team and work out why the invoices don&apos;t match. People in these roles have worked for nine years on average, so a junior hire is a gamble.</p>
 
@@ -188,9 +188,9 @@ export default function Page() {
 
       <p>Usually not for one or two broken processes. A full-time FDE makes sense when you have years of work queued up, or when you sell software that has to be installed inside each customer.</p>
 
-      <p>Train someone when you already have a strong engineer who likes talking to the people doing the work. They know your systems on day one. Give them one process and a deadline before you change their title.</p>
+      <p>Train someone when you already have a strong engineer who likes talking to the people doing the work. Give them one process and a deadline before you change their title.</p>
 
-      <p>Go <Link href="/blog/fractional-forward-deployed-engineer-2026-11-01/">fractional</Link> when the work is real but doesn&apos;t fill a week. Through Beyond Elevation, my firm, that starts from $5,800 a month for one to two days a week. Three months at that price is $17,400, about a third of the recruiter fee in the middle row. It won&apos;t replace a full-time engineer if you have ten processes waiting.</p>
+      <p>Go <Link href="/blog/fractional-forward-deployed-engineer-2026-11-01/">fractional</Link> when the work is real but doesn&apos;t fill a week. Through Beyond Elevation, my firm, that starts from $5,800 a month for one to two days a week. Three months at that price is $17,400, just over a third of the recruiter fee in the middle row. It won&apos;t cover ten processes.</p>
 
       <h2>What should I do this week if the role is still open?</h2>
 
