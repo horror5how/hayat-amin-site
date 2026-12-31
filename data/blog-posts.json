@@ -1794,5 +1794,13 @@
     "date": "2026-12-31",
     "category": "Founder Q&A",
     "hero": "/openai-presence-vs-sierra-2026-12-31.jpg"
+  },
+  {
+    "slug": "how-do-i-secure-ai-agents-in-the-enterprise-2026-12-31",
+    "title": "How Do I Secure AI Agents in the Enterprise?",
+    "description": "Give every AI agent its own login, the least access it needs, a person on high-risk actions, a full log and an off switch. A June 2026 survey found only 32% of enterprises give every agent its own identity. The risk table and a score to run this week, by Hayat Amin, a three-time exited CFO and AI operations specialist.",
+    "date": "2026-12-31",
+    "category": "Founder Q&A",
+    "hero": "/portraits-hayat/hayat-amin-alt-office-armscrossed.jpg"
   }
 ]

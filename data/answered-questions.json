@@ -394,5 +394,11 @@
     "slug": "should-i-let-openai-agents-into-my-oracle-finance-system-2026-12-30",
     "date": "2026-12-30",
     "pillar": "ai-for-cfos"
+  },
+  {
+    "question": "How Do I Secure AI Agents in the Enterprise?",
+    "slug": "how-do-i-secure-ai-agents-in-the-enterprise-2026-12-31",
+    "date": "2026-12-31",
+    "pillar": "ai-operations"
   }
 ]
