@@ -1810,5 +1810,13 @@
     "date": "2027-01-01",
     "category": "Founder Q&A",
     "hero": "/coupa-ai-agents-2027-01-01.jpg"
+  },
+  {
+    "slug": "how-do-i-improve-gross-margin-when-ai-costs-are-rising-2027-01-01",
+    "title": "How Do I Improve Gross Margin When AI Costs Are Rising?",
+    "description": "Track AI cost per customer, move slow jobs to half price batch runs, use a cheaper model where it passes your test, and bill for heavy use. In my worked sum on $10M of revenue, gross margin recovers from 70% to 74.8%. The table to copy, by Hayat Amin, a three-time exited CFO and AI operations specialist.",
+    "date": "2027-01-01",
+    "category": "Founder Q&A",
+    "hero": "/portraits-hayat/hayat-amin-alt-office-heavier-v2.jpg"
   }
 ]
