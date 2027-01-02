@@ -1818,5 +1818,13 @@
     "date": "2027-01-01",
     "category": "Founder Q&A",
     "hero": "/portraits-hayat/hayat-amin-alt-office-heavier-v2.jpg"
+  },
+  {
+    "slug": "meta-business-agent-pricing-2027-01-02",
+    "title": "Meta Business Agent Pricing: What Each Customer Chat Costs",
+    "description": "Meta Business Agent is free to start in the WhatsApp Business app. On the WhatsApp API it costs $2 per million tokens, about 4 to 5 cents a reply. The cost per chat, the catch and a sum to run first, by Hayat Amin.",
+    "date": "2027-01-02",
+    "category": "Founder Q&A",
+    "hero": "/meta-business-agent-pricing-2027-01-02.jpg"
   }
 ]
